@@ -25,6 +25,8 @@ Each writeup documents the full methodology — reconnaissance, enumeration, exp
 | [Compiled](./easy/compiled/) | Reverse Engineering | Ghidra, static analysis, strcmp logic, hardcoded passwords |
 | [The Game](./easy/thegame/) | Reverse Engineering | strings, grep, plain text secrets in binaries |
 | [Year of the Rabbit](./easy/yearoftherabbit/) | Linux / Web / Steganography | Burp Suite, image steganography, Brainfuck decoding, sudo UID overflow |
+| [Team](./easy/team/) | Linux / Web / Network | Virtual host discovery, backup file leak, LFI, SSH key extraction, command injection, cron privesc |
+| [Simple CTF](./easy/simplectf/) | Linux / Web / FTP | FTP anonymous login, credential leak, Hydra brute-force, sudo vim privesc (GTFOBins) |
 
 ---
 
@@ -84,6 +86,8 @@ tryhackme-writeups/
     ├── team/
     │   └── README.md
     └── yearoftherabbit/
+        └── README.md
+    └── simple_ctf/
         └── README.md
 ```
 
