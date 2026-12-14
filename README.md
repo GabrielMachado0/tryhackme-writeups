@@ -83,10 +83,10 @@ tryhackme-writeups/
     │   └── README.md
     ├── thegame/
     │   └── README.md
+    ├── yearoftherabbit/
+    │   └── README.md
     ├── team/
     │   └── README.md
-    └── yearoftherabbit/
-        └── README.md
     └── simple_ctf/
         └── README.md
 ```
